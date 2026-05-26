@@ -1046,7 +1046,7 @@ async function coalesceWithPreviousAssets(assetsDir: string) {
 		}
 		// pipe into untar
 		// `keep-existing` is important here because we don't want to overwrite the new assets
-		// if they have the same name as the old assets becuase they will have different sentry debugIds
+		// if they have the same name as the old assets because they will have different sentry debugIds
 		// and it will mess up the inline source viewer on sentry errors.
 		const out = tar.x({ cwd: assetsDir, 'keep-existing': true })
 		if (!Body?.transformToWebStream) {
